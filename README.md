@@ -1,73 +1,61 @@
 <div align="center">
-  <img src="./assets/codeforge-logo.svg" alt="CodeForge IDE Logo" width="88" height="88" />
-  <h1>CodeForge IDE</h1>
-  <p><strong>Local-First AI Software Engineering Workspace for Windows</strong></p>
 
-  <p>
-    <a href="https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Windows%20x64%20(.exe)-f97316?style=for-the-badge&logo=windows" alt="Download for Windows x64" />
-    </a>
-    <img src="https://img.shields.io/badge/Version-v1.0.0-11131a?style=for-the-badge" alt="Version v1.0.0" />
-    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-11131a?style=for-the-badge" alt="Platform Windows 10/11 x64" />
-  </p>
+# CodeForge
 
-  <p>
-    <a href="https://codeforgeide.vercel.app/">Official Website</a> ·
-    <a href="https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest">Latest Release</a> ·
-    <a href="./CHANGELOG.md">Changelog</a> ·
-    <a href="./SECURITY.md">Security</a> ·
-    <a href="./SUPPORT.md">Support</a>
-  </p>
+**Local-First AI Coding Workspace for Windows**
+
+[![Version](https://img.shields.io/badge/version-1.0.0-f97316?style=for-the-badge)](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(x64)-1a1b1e?style=for-the-badge)](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest)
+[![Privacy](https://img.shields.io/badge/API%20Keys-Local%20DPAPI%20Only-22c55e?style=for-the-badge)](./SECURITY.md)
+
+[**Download Windows Installer (`CodeForge-Setup-1.0.0-x64.exe`)**](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest/download/CodeForge-Setup-1.0.0-x64.exe) · [**Official Website**](https://codeforge-desktop.vercel.app) · [**Support**](./SUPPORT.md) · [**Security**](./SECURITY.md)
+
 </div>
 
 ---
 
-## Overview
+## Why CodeForge?
 
-**CodeForge IDE** is a local-first Windows desktop development environment combining a multi-tab Monaco code editor, integrated ConPTY terminal, Visual Git Manager, and an AI engineering orchestrator with encrypted local credential storage.
+CodeForge is a high-speed, local-first AI coding IDE built for Windows developers who want full control over their code, models, and credentials:
 
-Your source code, SQLite project history, conversations, and API keys stay locally on your machine.
-
----
-
-## Core Capabilities
-
-- **AI-Assisted Software Engineering & Task Decomposition** — Analyzes engineering requests, breaks complex work into dependency-ordered subtasks, and executes tools with live progress tracking.
-- **Intelligent Model Orchestration** — Supports Single-Model pinning, Auto routing, Favorites routing, and external AI Gateways (such as OmniRoute) with automatic failover on rate limits.
-- **Inline Code Review & File Changes** — Inspect AI-proposed modifications directly inside the main Monaco editor with green additions, red removals, per-hunk Accept/Reject, undo/redo, and line-level comments.
-- **Integrated Development Environment** — Multi-tab Monaco editor, File Explorer, Visual Git Manager (with branch commit graph), and integrated ConPTY terminal.
-- **Project-Aware Context & MCP Integrations** — Workspace-scoped `.codeforge/memory.json` context and Model Context Protocol (MCP) tool integrations with explicit permission prompts.
-- **Local-First Security** — API keys and MCP tokens are encrypted locally via Windows DPAPI (`safeStorage`) and never bundled or uploaded.
+- **Multi-Provider AI & Auto-Failover** — Connect OpenCode, Anthropic, Google Gemini, OpenRouter, Ollama, or custom gateways with automatic model failover and Plan Mode (read-only analysis) vs. Full Control.
+- **Monaco Editor & Visual Diffs** — Full IDE editing, inline diff review, and workspace search/file tree.
+- **Integrated ConPTY Terminal** — Multi-tab PowerShell / Git Bash terminal with live dev-server detection.
+- **Visual Git & Time Machine** — Inspect commits, branches, diffs, and workspace checkpoints.
+- **MCP & Skills Support** — Connect Model Context Protocol tools with per-tool read/write permission enforcement.
+- **Privacy-First by Design** — Your API keys are encrypted locally using Windows DPAPI (`safeStorage`), and your source code, prompts, conversations, and local SQLite database never leave your device unless you explicitly send a prompt to your chosen AI provider.
 
 ---
 
-## Download & Installation (Windows x64)
+## Download & Verify (Windows x64)
 
-1. Go to the **[Latest Release](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest)** page.
-2. Download **`CodeForge-Setup-1.0.0-x64.exe`**.
-3. Verify the SHA-256 checksum against [`CHECKSUMS.txt`](./CHECKSUMS.txt):
+1. Download **[`CodeForge-Setup-1.0.0-x64.exe`](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest/download/CodeForge-Setup-1.0.0-x64.exe)** from [Releases](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/latest).
+2. Verify the SHA-256 checksum against [`CHECKSUMS.txt`](./CHECKSUMS.txt):
    ```powershell
    Get-FileHash .\CodeForge-Setup-1.0.0-x64.exe -Algorithm SHA256
    ```
-4. Run the installer wizard, choose your preferred installation directory, and launch **CodeForge**.
+   Expected SHA-256 (`v1.0.0`):
+   ```text
+   5ad05f39369678699f21ba613b48739dd19c055874e44cb3c7b6935318579490
+   ```
+3. Run the installer and optionally sign in with Google to personalize your workspace.
 
 ---
 
 ## System Requirements
 
-| Requirement | Minimum Specification |
+| Requirement | Minimum |
 |---|---|
-| Operating System | Windows 10 (64-bit) or Windows 11 (64-bit) |
-| Architecture | x64 (`x86_64`) |
-| RAM | 8 GB (16 GB recommended for large workspaces) |
-| Disk Space | 1.5 GB free disk space |
+| **OS** | Windows 10 / Windows 11 (64-bit) |
+| **Architecture** | `x64` |
+| **RAM** | 8 GB (16 GB recommended) |
+| **Storage** | 1.5 GB free disk space |
 
 ---
 
-## Documentation & Links
+## Documentation & Policies
 
-- **Official Website:** https://codeforgeide.vercel.app/
-- **Privacy Policy:** https://codeforgeide.vercel.app/privacy
-- **Terms & Conditions:** https://codeforgeide.vercel.app/terms
-- **Support & FAQ:** https://codeforgeide.vercel.app/support
-- **Security & Checksums:** [`SECURITY.md`](./SECURITY.md) · [`CHECKSUMS.txt`](./CHECKSUMS.txt)
+- **[Changelog](./CHANGELOG.md)** — Release history and updates
+- **[Security Policy](./SECURITY.md)** — Credential encryption, data minimization, and vulnerability reporting
+- **[Support Guide](./SUPPORT.md)** — Troubleshooting and help resources
+- **[Checksums](./CHECKSUMS.txt)** — Verified SHA-256 hashes for official release binaries
