@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#151821"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="p1" d="M 250 180 C 330 180, 350 180, 420 180"/>
+    <path id="p2" d="M 540 165 C 615 165, 625 75, 700 75"/>
+    <path id="p3" d="M 540 175 C 615 175, 625 145, 700 145"/>
+    <path id="p4" d="M 540 185 C 615 185, 625 215, 700 215"/>
+    <path id="p5" d="M 540 195 C 615 195, 625 285, 700 285"/>
+  </defs>
+
+  <rect width="960" height="360" rx="18" fill="url(#bg)" stroke="#262a36" stroke-width="1.5"/>
+  <!-- Subtle Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="60" x2="960" y2="60"/><line x1="0" y1="120" x2="960" y2="120"/>
+    <line x1="0" y1="180" x2="960" y2="180"/><line x1="0" y1="240" x2="960" y2="240"/>
+    <line x1="0" y1="300" x2="960" y2="300"/>
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/><line x1="640" y1="0" x2="640" y2="360"/>
+    <line x1="800" y1="0" x2="800" y2="360"/>
+  </g>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">CODEFORGE IDE · WINDOWS x64</text>
+  <text x="36" y="64" fill="#e5e7eb" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Local-First AI Orchestration &amp; Failover Engine</text>
+
+  <!-- Animated Paths -->
+  <g fill="none" stroke="#f97316" stroke-opacity="0.32" stroke-width="2.2">
+    <use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/><use href="#p5"/>
+  </g>
+
+  <!-- Animated Data Packets -->
+  <circle r="4.5" fill="#fb923c" filter="url(#glow)">
+    <animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#22c55e" filter="url(#glow)">
+    <animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#fb923c" filter="url(#glow)">
+    <animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#a78bfa" filter="url(#glow)">
+    <animateMotion dur="2.6s" begin="0.2s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion>
+  </circle>
+
+  <!-- Left Node: Workspace -->
+  <rect x="44" y="132" width="206" height="96" rx="14" fill="#141824" stroke="#303647" stroke-width="1.5"/>
+  <rect x="44" y="132" width="206" height="4" rx="2" fill="url(#orangeGrad)"/>
+  <text x="64" y="164" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DESKTOP WORKSPACE</text>
+  <text x="64" y="186" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Plan Mode / Full Control</text>
+  <text x="64" y="208" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="11">SQLite · DPAPI Keys · ConPTY</text>
+
+  <!-- Center Node: Orchestrator -->
+  <rect x="420" y="128" width="120" height="104" rx="16" fill="#1a1f2e" stroke="#f97316" stroke-width="2" filter="url(#glow)"/>
+  <circle cx="480" cy="166" r="14" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-width="1.5">
+    <animate attributeName="r" values="13;17;13" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="480" y="171" fill="#f97316" font-family="Consolas, monospace" font-size="13" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+  <text x="480" y="200" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">AI Gateway</text>
+  <text x="480" y="216" fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="middle">Auto-Failover</text>
+
+  <!-- Right Nodes: Providers -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="700" y="50" width="216" height="50" rx="10" fill="#141824" stroke="#2d3343"/>
+    <circle cx="722" cy="75" r="5" fill="#22c55e"/>
+    <text x="738" y="73" fill="#ffffff" font-size="12" font-weight="700">Anthropic Claude</text>
+    <text x="738" y="89" fill="#9ca3af" font-size="10">Direct Adapter · Streaming</text>
+
+    <rect x="700" y="120" width="216" height="50" rx="10" fill="#141824" stroke="#2d3343"/>
+    <circle cx="722" cy="145" r="5" fill="#f97316"/>
+    <text x="738" y="143" fill="#ffffff" font-size="12" font-weight="700">Google Gemini</text>
+    <text x="738" y="159" fill="#9ca3af" font-size="10">Direct Adapter · Multimodal</text>
+
+    <rect x="700" y="190" width="216" height="50" rx="10" fill="#141824" stroke="#2d3343"/>
+    <circle cx="722" cy="215" r="5" fill="#38bdf8"/>
+    <text x="738" y="213" fill="#ffffff" font-size="12" font-weight="700">OpenRouter / OpenCode</text>
+    <text x="738" y="229" fill="#9ca3af" font-size="10">Multi-Model Pool &amp; Free Tier</text>
+
+    <rect x="700" y="260" width="216" height="50" rx="10" fill="#141824" stroke="#2d3343"/>
+    <circle cx="722" cy="285" r="5" fill="#a78bfa"/>
+    <text x="738" y="283" fill="#ffffff" font-size="12" font-weight="700">Ollama (100% Offline)</text>
+    <text x="738" y="299" fill="#9ca3af" font-size="10">Local Models · Zero Cloud</text>
+  </g>
+</svg>

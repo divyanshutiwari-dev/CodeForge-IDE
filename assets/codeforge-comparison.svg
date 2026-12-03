@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+  <rect width="960" height="320" rx="16" fill="#0d0f15" stroke="#262a36" stroke-width="1.5"/>
+  <text x="34" y="38" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">CAPABILITY COMPARISON</text>
+  <text x="34" y="60" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">CodeForge IDE vs. Cloud-Only AI Editors vs. Basic Editors</text>
+
+  <!-- Table Header -->
+  <rect x="34" y="80" width="892" height="34" rx="8" fill="#181c28"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="52" y="102" fill="#d1d5db">Capability</text>
+    <text x="410" y="102" fill="#f97316" text-anchor="middle">CodeForge IDE</text>
+    <text x="635" y="102" fill="#9ca3af" text-anchor="middle">Cloud-Only AI IDEs</text>
+    <text x="835" y="102" fill="#9ca3af" text-anchor="middle">Basic Editors</text>
+  </g>
+
+  <!-- Rows -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <text x="52" y="140" fill="#f3f4f6">API Keys Encrypted Locally (Windows DPAPI)</text>
+    <text x="410" y="140" fill="#22c55e" font-weight="700" text-anchor="middle">✓ 100% Local</text>
+    <text x="635" y="140" fill="#f87171" text-anchor="middle">✗ Cloud Proxied</text>
+    <text x="835" y="140" fill="#6b7280" text-anchor="middle">— N/A</text>
+    <line x1="34" y1="154" x2="926" y2="154" stroke="#ffffff" stroke-opacity="0.06"/>
+
+    <text x="52" y="178" fill="#f3f4f6">Multi-Provider Auto-Failover &amp; Local Ollama</text>
+    <text x="410" y="178" fill="#22c55e" font-weight="700" text-anchor="middle">✓ Built-In</text>
+    <text x="635" y="178" fill="#fbbf24" text-anchor="middle">◐ Limited</text>
+    <text x="835" y="178" fill="#f87171" text-anchor="middle">✗ Plugin Only</text>
+    <line x1="34" y1="192" x2="926" y2="192" stroke="#ffffff" stroke-opacity="0.06"/>
+
+    <text x="52" y="216" fill="#f3f4f6">Read-Only Plan Mode + Tool Approval Gate</text>
+    <text x="410" y="216" fill="#22c55e" font-weight="700" text-anchor="middle">✓ Enforced</text>
+    <text x="635" y="216" fill="#fbbf24" text-anchor="middle">◐ Partial</text>
+    <text x="835" y="216" fill="#f87171" text-anchor="middle">✗ None</text>
+    <line x1="34" y1="230" x2="926" y2="230" stroke="#ffffff" stroke-opacity="0.06"/>
+
+    <text x="52" y="254" fill="#f3f4f6">Offline SQLite Memory, Skills &amp; Visual Git</text>
+    <text x="410" y="254" fill="#22c55e" font-weight="700" text-anchor="middle">✓ Native SQLite</text>
+    <text x="635" y="254" fill="#f87171" text-anchor="middle">✗ Remote Sync</text>
+    <text x="835" y="254" fill="#fbbf24" text-anchor="middle">◐ Extensions</text>
+    <line x1="34" y1="268" x2="926" y2="268" stroke="#ffffff" stroke-opacity="0.06"/>
+
+    <text x="52" y="292" fill="#f3f4f6">Integrated ConPTY Terminal + MCP Tool Bridge</text>
+    <text x="410" y="292" fill="#22c55e" font-weight="700" text-anchor="middle">✓ Native</text>
+    <text x="635" y="292" fill="#22c55e" text-anchor="middle">✓ Supported</text>
+    <text x="835" y="292" fill="#fbbf24" text-anchor="middle">◐ Terminal Only</text>
+  </g>
+</svg>
