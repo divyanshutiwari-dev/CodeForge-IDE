@@ -70,7 +70,7 @@ Connect your own keys directly—no CodeForge cloud proxy required:
 
 | Release | Installer | SHA-256 |
 | --- | --- | --- |
-| **CodeForge v2.0 beta** *(Recommended)* | [`CodeForge-Setup-2.0.0-beta-x64.exe`](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/download/v2.0-beta/CodeForge-Setup-2.0.0-beta-x64.exe) | `0864cf079dc973d131502c1f349429f22a7f5c9b95bbc8e41c5a3a5fab85f77f` |
+| **CodeForge v2.0 beta** *(Recommended)* | [`CodeForge-Setup-2.0.0-beta-x64.exe`](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/download/v2.0-beta/CodeForge-Setup-2.0.0-beta-x64.exe) | `8cce408f2fe3244b623be86fe147a293561dc590eed015de68513b12641a263a` |
 | **CodeForge v1.0.0** *(Initial Release)* | [`CodeForge-Setup-1.0.0-x64.exe`](https://github.com/divyanshutiwari-dev/CodeForge-IDE/releases/download/v1.0.0/CodeForge-Setup-1.0.0-x64.exe) | `5ad05f39369678699f21ba613b48739dd19c055874e44cb3c7b6935318579490` |
 
 Verify the downloaded installer checksum in PowerShell:
